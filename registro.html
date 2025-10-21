@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Feria Académica 2025</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="img/favicon-utp.png" alt="Logo UT">
+                    <span>Universidad Tecnológica</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="carreras.html">Carreras</a></li>
+                    <li><a href="horarios.html">Horarios</a></li>
+                    <li><a href="registro.html" class="active">Registro</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <h1>Registro Feria Académica 2025</h1>
+            <p>Completa el formulario y asegura tu participación</p>
+        </section>
+
+        <section class="registro">
+            <div class="container">
+                <div class="registro-grid">
+                    
+                    <aside class="registro-info">
+                        <img src="img/registro.jpg" alt="Registro" class="registro-img">
+                        <h3>Beneficios de Registrarte</h3>
+                        <ul class="beneficios">
+                            <li>✅ Acceso prioritario a charlas</li>
+                            <li>✅ Material digital exclusivo</li>
+                            <li>✅ Certificado de participación</li>
+                            <li>✅ Descuentos en admisión</li>
+                            <li>✅ Asesoría vocacional</li>
+                        </ul>
+                        <div class="info-note">
+                            <p><strong>Los campos con (*) son obligatorios</strong></p>
+                        </div>
+                    </aside>
+
+                    <div class="form-container">
+                        <form action="#" method="post">
+                            
+                            <fieldset>
+                                <legend>Información Personal</legend>
+                                
+                                <div class="form-group">
+                                    <label for="nombre">Nombre Completo *</label>
+                                    <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="100" placeholder="Ej: Juan Carlos Pérez">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="cedula">Cédula o Pasaporte *</label>
+                                    <input type="text" id="cedula" name="cedula" required pattern="[0-9\-A-Za-z]{5,20}" placeholder="Ej: 8-123-4567">
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="email">Correo Electrónico *</label>
+                                        <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="telefono">Teléfono *</label>
+                                        <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{4}-[0-9]{4}|[0-9]{8}" placeholder="6123-4567">
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="fecha">Fecha de Nacimiento *</label>
+                                        <input type="date" id="fecha" name="fecha" required min="1990-01-01" max="2010-12-31">
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="genero">Género *</label>
+                                        <select id="genero" name="genero" required>
+                                            <option value="">Seleccione...</option>
+                                            <option value="masculino">Masculino</option>
+                                            <option value="femenino">Femenino</option>
+                                            <option value="otro">Otro</option>
+                                            <option value="no-especificar">Prefiero no especificar</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </fieldset>
+
+                            <fieldset>
+                                <legend>Información Académica</legend>
+
+                                <div class="form-group">
+                                    <label for="nivel">Nivel Educativo Actual *</label>
+                                    <select id="nivel" name="nivel" required>
+                                        <option value="">Seleccione...</option>
+                                        <option value="secundaria-cursando">Cursando Secundaria</option>
+                                        <option value="secundaria-completa">Secundaria Completa</option>
+                                        <option value="universidad-cursando">Cursando Universidad</option>
+                                        <option value="universidad-completa">Universidad Completa</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="institucion">Institución Educativa</label>
+                                    <input type="text" id="institucion" name="institucion" maxlength="150" placeholder="Nombre de tu colegio o universidad">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="carrera">Carrera de Interés *</label>
+                                    <select id="carrera" name="carrera" required>
+                                        <option value="">Seleccione...</option>
+                                        <option value="ingenieria-sistemas">Ingeniería en Sistemas</option>
+                                        <option value="ingenieria-civil">Ingeniería Civil</option>
+                                        <option value="ingenieria-industrial">Ingeniería Industrial</option>
+                                        <option value="desarrollo-software">Desarrollo y Gestión de Software</option>
+                                        <option value="aun-no-decido">Aún no he decidido</option>
+                                    </select>
+                                </div>
+                            </fieldset>
+
+                            <fieldset>
+                                <legend>Participación en la Feria</legend>
+
+                                <div class="form-group">
+                                    <label>Charlas de Interés (selecciona al menos una) *</label>
+                                    <div class="checkbox-group">
+                                        <label>
+                                            <input type="checkbox" name="charlas" value="charla-sistemas" required>
+                                            Innovación y Tecnología en Sistemas
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" name="charlas" value="charla-civil">
+                                            El Futuro de la Infraestructura
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" name="charlas" value="charla-industrial">
+                                            Optimización de Procesos Industriales
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" name="charlas" value="charla-software">
+                                            Desarrollo Ágil de Software
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" name="charlas" value="charla-mujeres">
+                                            Mujeres en Ingeniería y STEM
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" name="charlas" value="charla-becas">
+                                            Becas y Financiamiento
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="conociste">¿Cómo conociste la feria? *</label>
+                                    <select id="conociste" name="conociste" required>
+                                        <option value="">Seleccione...</option>
+                                        <option value="redes-sociales">Redes Sociales</option>
+                                        <option value="sitio-web">Sitio Web Universidad</option>
+                                        <option value="recomendacion">Recomendación</option>
+                                        <option value="colegio">Mi Colegio</option>
+                                        <option value="publicidad">Publicidad</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="comentarios">Comentarios o Preguntas (opcional)</label>
+                                    <textarea id="comentarios" name="comentarios" rows="4" maxlength="500" placeholder="Escribe tus comentarios aquí..."></textarea>
+                                </div>
+                            </fieldset>
+
+                            <fieldset>
+                                <legend>Términos y Condiciones</legend>
+                                
+                                <div class="checkbox-group">
+                                    <label>
+                                        <input type="checkbox" name="terminos" required>
+                                        Acepto los términos y condiciones *
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="privacidad" required>
+                                        Acepto la política de privacidad *
+                                    </label>
+                                    <label>
+                                        <input type="checkbox" name="notificaciones">
+                                        Deseo recibir información de eventos futuros
+                                    </label>
+                                </div>
+                            </fieldset>
+
+                            <div class="form-actions">
+                                <button type="reset" class="btn-secondary">Limpiar</button>
+                                <button type="submit" class="btn-primary">Completar Registro</button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Universidad Tecnológica</h3>
+                    <p>Formando profesionales desde 1980</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Contacto</h3>
+                    <p>📞 +507 123-4567</p>
+                    <p>✉️ info@utp.ac.pa</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Enlaces</h3>
+                    <p><a href="index.html">Inicio</a></p>
+                    <p><a href="carreras.html">Carreras</a></p>
+                </div>
+                <div class="footer-col">
+                    <h3>Redes</h3>
+                    <p>Facebook | Instagram</p>
+                    <p>Twitter | LinkedIn</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Universidad Tecnológica. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
